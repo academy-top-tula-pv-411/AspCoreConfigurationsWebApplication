@@ -1,0 +1,10 @@
+{
+  "name": "Bobby",
+  "role": "admin",
+  "company": {
+    "title": "Yandex",
+    "address": {
+      "city": "Moscow"
+    }
+  }
+}
